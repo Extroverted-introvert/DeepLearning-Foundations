@@ -1,4 +1,5 @@
 # Foundations of Deep Learning with PyTorch
+![alt text](activations.png)
 
 ## Overview
 
@@ -26,6 +27,7 @@ This project is structured as a step-by-step learning path, covering essential t
     -   Assessing model performance on unseen test data.
     -   Understanding and identifying overfitting, underfitting, and good generalization.
 
+![alt text](Activationimpact.png)
 ---
 
 ## Notebooks Overview
@@ -62,7 +64,7 @@ This project uses the **Concrete Compressive Strength** dataset, available from 
 
 **Target:**
 *   Concrete Compressive Strength (MPa)
-
+![alt text](concretestrngthhist.png)
 ---
 
 ## Requirements
